@@ -3,7 +3,7 @@
 
 
 
-# MoneyPit Wiki:  
+# AwesomeProject Wiki:  
 * [MVP-List](https://github.com/uribgp/capstone-project/wiki/MVP-List)
 
 * [Backend Routes](https://github.com/uribgp/capstone-project/wiki/Backend-Routes)
