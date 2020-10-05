@@ -7,7 +7,7 @@
      },
   2: {
       id: 2,
-      email: demo@moneypit.com,
+      email: demo@awesomeproject.com,
      },
   3: {
       id: 3,
