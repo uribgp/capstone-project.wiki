@@ -1,16 +1,15 @@
-## **Welcome to the MoneyPit wiki!**
-#### [MoneyPit](https://moneypit.heroku.app) is a clone of the popular crowdfunding site, [Kickstarter](www.kickstarter.com)
-##### Create or Back a project!
+## **Welcome to the AwesomeProject wiki!**
+#### [AwesomeProject](https://github.com/uribgp/capstone-project) takes inspiration from various video hosting sites
 
 
 
 # MoneyPit Wiki:  
-* [MVP-List](https://github.com/tadeo-garcia/moneypit/wiki/MVP-List)
+* [MVP-List](https://github.com/uribgp/capstone-project/wiki/MVP-List)
 
-* [Backend Routes](https://github.com/tadeo-garcia/moneypit/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/uribgp/capstone-project/wiki/Backend-Routes)
 
-* [Frontend Routes](https://github.com/tadeo-garcia/moneypit/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/uribgp/capstone-project/wiki/Frontend-Routes)
 
-* [Schema](https://github.com/tadeo-garcia/moneypit/wiki/Schema)
+* [Schema](https://github.com/uribgp/capstone-project/wiki/Schema)
 
-* [Sample State](https://github.com/tadeo-garcia/moneypit/wiki/Sample-State)
+* [Sample State](https://github.com/uribgp/capstone-project/wiki/Sample-State)
