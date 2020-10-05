@@ -8,39 +8,37 @@
 * There is an available demo to explore full functionality of the site.
 * Users cannot use certain aspects of MoneyPit without logging in: follow users, back projects, create projects.
 
-#### Home Page (Start: Tuesday, 9/30/20; End: Thursday, 10/01/20)
+#### Home Page (Start: ; End: )
 
 * Navbar that will persist through user experience with...
   * Search functionality
   * User Dashboard modal
-  * Link to project exploration by category
-* A featured project with slice of project data...
-  * Project image
-  * Project title
-  * Project owner
-  * Project funding percentage
+  * Link to video exploration by category
+* A featured video with slice of video data...
+  * Video image
+  * Video title
+  * Video owner
   * Buttons for..
-    * More like this (thumbs up icon)
-    * Less like this (thumbs down icon)
-* Project cards by category
+    * Play now (Play icon)
+    * Save for later (Page icon)
+* Video cards by category
 
-#### Search / Categories (Start: 10/01/20; End: Friday, 10/02/20)
-* Search by project name or project category
+#### Search / Categories (Start:; End: Friday, 10/02/20)
+* Search by Video name or video category
 
-#### Individual Project Page (Start: 10/01/20; End: Friday, 10/02/20)
-* Provides a project overview...
-  * What is the project.
-  * When did it start and when does it end
-  * What is the funding goal
-  * How much has been funded (by dollars and percentage)
-  * Where is the project located (City, State)
-* Show rewards for backers to choose if they want to back the project (make a pledge).
+#### Individual Videos Page (Start:; End:)
+* Provides a videos overview...
+  * What is the video.
+  * When was this video posted
+  * What category does this video belong to
+  * How many have commented
+* a place to add comments/feedback (add a comment).
 
-#### Backed Projects Page (Start: Friday, 10/02/20; End: 10/04/20)
-* Dashboard view for the user to see which projects they have backed
-* List of projects will include...
-  * Project image
-  * Project title
-  * Pledged amount (how much backer paid)
-  * Reward with reward title and Estimated Delivery Date
-  * Deadline (project end date if still open)
+#### Commented on Page (Start: Friday, 10/02/20; End: 10/04/20)
+* Dashboard view for the user to see which videos they have commented on
+* List of videos will include...
+  * Video image
+  * Video title
+  * Amount of Comments (how many have commented)
+  * Comments tab with link to different comments
+  * Date Posted
