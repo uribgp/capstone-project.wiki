@@ -19,13 +19,13 @@ The following will render in the App between NavBar and Footer:
   * Signup Component
 
 * /dashboard
-  * Dashboard that displays a feed of projects
+  * Dashboard that displays a feed of videos
 
-* /projects/:id
+* /videos/:id
   * Displays Single Project Page
 
-* /projects/:category
-  * Displays A Grid of Projects Sorted by Category
+* /videos/:category
+  * Displays A Grid of Videos Sorted by Category
 
 * /user/:id
-  * Displays Details about a User and their backed Projects
+  * Displays Details about a User, their posted videos, and videos they have saved or commented on
