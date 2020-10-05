@@ -1,6 +1,6 @@
 # MVP List
 
-## Initial hosting on Heroku (09/30/20).
+## Initial hosting on Heroku ().
 
 #### New Account Creation, Login, and Guest/Demo Login (Start Monday, 09/28/20; End: Tuesday, 9/29/20)
 
