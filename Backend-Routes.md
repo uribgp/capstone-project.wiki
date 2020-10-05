@@ -29,5 +29,5 @@
 
 - Show Category Page
     - Get /api/categories 
-- Show All Projects of Category
-    - Get /api/:category_id/projects 
+- Show All Videos of Category
+    - Get /api/:category_id/videos 
