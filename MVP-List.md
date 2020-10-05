@@ -8,6 +8,14 @@
 * There is an available demo to explore full functionality of the site.
 * Users cannot use certain aspects of MoneyPit without logging in: follow users, back projects, create projects.
 
+
+#### Post Video (Start: ; End: )
+
+* Upload a video through AWS
+  * Select Video
+  * Give Video a title and description
+  * Upload Video
+
 #### Home Page (Start: ; End: )
 
 * Navbar that will persist through user experience with...
