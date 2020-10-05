@@ -10,6 +10,6 @@
 
 * [Frontend Routes](https://github.com/uribgp/capstone-project/wiki/Frontend-Routes)
 
-* [Schema](https://github.com/uribgp/capstone-project/wiki/Schema)
+* [Schema](https://drawsql.app/none-85/diagrams/awesomeproject/embed)
 
 * [Sample State](https://github.com/uribgp/capstone-project/wiki/Sample-State)
